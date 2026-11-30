@@ -145,7 +145,7 @@ extend-immutable-calls = [
 dev = [
     "anyio>=4.15.1",
     "coverage>=7.17.5",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
 ]
 
 
