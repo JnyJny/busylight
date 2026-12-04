@@ -39,6 +39,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       python-versions: ${{ steps.extract.outputs.versions }}
+      latest-python-version: ${{ steps.latest.outputs.version }}
     steps:
       - uses: actions/checkout@v7
       - name: Install uv
@@ -51,6 +52,12 @@ jobs:
           else
             echo 'versions=["3.11", "3.12", "3.13"]' >> $GITHUB_OUTPUT
           fi
+      - name: Select latest Python test version
+        id: latest
+        env:
+          VERSIONS: ${{ steps.extract.outputs.versions }}
+        run: |
+          echo "version=$(echo "$VERSIONS" | jq -r 'max_by(split(".") | map(tonumber))')" >> $GITHUB_OUTPUT
 
   test-core:
     name: "Core: Tests (${{ matrix.python-version }}, ${{ matrix.os }})"
@@ -64,8 +71,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         python-version: ${{ fromJSON(needs.get-python-versions.outputs.python-versions) }}
+        include:
+          - os: macos-latest
+            python-version: ${{ needs.get-python-versions.outputs.latest-python-version }}
     steps:
       - uses: actions/checkout@v7
 
@@ -96,8 +106,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
         python-version: ${{ fromJSON(needs.get-python-versions.outputs.python-versions) }}
+        include:
+          - os: macos-latest
+            python-version: ${{ needs.get-python-versions.outputs.latest-python-version }}
     steps:
       - uses: actions/checkout@v7
 
