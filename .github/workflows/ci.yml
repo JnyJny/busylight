@@ -27,10 +27,12 @@ jobs:
               - 'packages/busylight-core/**'
               - 'pyproject.toml'
               - 'uv.lock'
+              - '.github/workflows/ci.yml'
             cli:
               - 'packages/busylight/**'
               - 'pyproject.toml'
               - 'uv.lock'
+              - '.github/workflows/ci.yml'
 
   get-python-versions:
     name: Get Python test versions
@@ -67,10 +69,6 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Install system dependencies (Linux)
-        if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libudev-dev libusb-1.0-0-dev
-
       - name: Install uv
         uses: astral-sh/setup-uv@v7
         with:
@@ -102,10 +100,6 @@ jobs:
         python-version: ${{ fromJSON(needs.get-python-versions.outputs.python-versions) }}
     steps:
       - uses: actions/checkout@v7
-
-      - name: Install system dependencies (Linux)
-        if: runner.os == 'Linux'
-        run: sudo apt-get update && sudo apt-get install -y libudev-dev libusb-1.0-0-dev
 
       - name: Install uv
         uses: astral-sh/setup-uv@v7
