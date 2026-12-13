@@ -10,7 +10,7 @@ requires-python = ">=3.11,<4.0"
 dependencies = [
     "loguru",
     "pyserial>=3.5",
-    "hidapi>=0.14.0.post4",
+    "hidapi>=0.16.0",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
