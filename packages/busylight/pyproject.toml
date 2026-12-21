@@ -40,7 +40,7 @@ busyserve = "busylight.busyserve:busyserve_cli"
 [project.optional-dependencies]
 webapi = [
     "fastapi>=0.168.3",
-    "uvicorn>=0.56.0",
+    "uvicorn>=0.58.0",
 ]
 web = [
     "fastapi>=0.168.3",
