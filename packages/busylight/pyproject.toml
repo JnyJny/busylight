@@ -15,7 +15,7 @@ dependencies = [
     "loguru>=0.8.0",
     "pyserial>=3.5",
     "typer>=0.30.1",
-    "webcolors>=24.11.1",
+    "webcolors>=26.12.0",
 ]
 classifiers = [
   "License :: OSI Approved :: Apache Software License",
