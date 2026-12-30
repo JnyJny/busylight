@@ -144,7 +144,7 @@ extend-immutable-calls = [
 [dependency-groups]
 dev = [
     "anyio>=4.15.1",
-    "coverage>=7.18.0",
+    "coverage>=7.18.1",
     "httpx>=0.29.0",
 ]
 
