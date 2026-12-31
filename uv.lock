@@ -157,7 +157,7 @@ requires-dist = [
     { name = "pyserial", specifier = ">=3.5" },
     { name = "typer", specifier = ">=0.30.1" },
     { name = "uvicorn", marker = "extra == 'webapi'", specifier = ">=0.58.0" },
-    { name = "webcolors", specifier = ">=26.12.0" },
+    { name = "webcolors", specifier = ">=26.12.1" },
 ]
 provides-extras = ["webapi", "web", "docs"]
 
@@ -1978,11 +1978,11 @@ wheels = [
 
 [[package]]
 name = "webcolors"
-version = "26.12.0"
+version = "26.12.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a8/b7/e5e2e64a392b4f6e9f5869db3ea295ef566d6045aea4e32fc53ffb01c5c2/webcolors-26.12.0.tar.gz", hash = "sha256:eae3e939bd63ad0416a3e10b862fe8a925a2e02feff9ff7be29f593597c9c050", size = 50930, upload-time = "2026-12-27T07:52:37.288Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/14/00/7ab2e8ce4be93808f9ab630de742f6375885f28c9f344f4548d455e509f2/webcolors-26.12.1.tar.gz", hash = "sha256:e4a3403af39480235f5ff5f8419f45c1d6979ceb928b54fbf49d08796df868d3", size = 50586, upload-time = "2026-12-28T06:53:39.318Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c7/d9/b46dcbf5e267c194ed17e37cca85a67ff6cdaf5e885a403293376e8d4ab8/webcolors-26.12.0-py3-none-any.whl", hash = "sha256:dfc3030135848330f096f3a126b0666aa3cb25ba7c2cbd65a49e58f5f76eb3ea", size = 16560, upload-time = "2026-12-27T07:52:36.367Z" },
+    { url = "https://files.pythonhosted.org/packages/f7/23/5f3e4e80575f156b7a286e4309e9de0d2a70421e994d62a647856336368b/webcolors-26.12.1-py3-none-any.whl", hash = "sha256:ebe6cfbd9bf586f2f5c5a8e6708655955292c71f55adbaaa22a200522fa0eab4", size = 16541, upload-time = "2026-12-28T06:53:38.37Z" },
 ]
 
 [[package]]
