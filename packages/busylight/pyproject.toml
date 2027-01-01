@@ -39,11 +39,11 @@ busyserve = "busylight.busyserve:busyserve_cli"
 
 [project.optional-dependencies]
 webapi = [
-    "fastapi>=0.169.0",
+    "fastapi>=0.170.2",
     "uvicorn>=0.58.0",
 ]
 web = [
-    "fastapi>=0.169.0",
+    "fastapi>=0.170.2",
 ]
 docs = [
     "mkdocs>=1.6.1",
