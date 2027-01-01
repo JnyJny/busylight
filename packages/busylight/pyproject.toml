@@ -14,7 +14,7 @@ dependencies = [
     "hidapi>=0.16.0",
     "loguru>=0.8.0",
     "pyserial>=3.5",
-    "typer>=0.30.1",
+    "typer>=0.30.3",
     "webcolors>=26.12.0",
 ]
 classifiers = [
